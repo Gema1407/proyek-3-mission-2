@@ -1,8 +1,3 @@
-Tentu, ini adalah draf README.md yang bisa Anda gunakan untuk proyek GitHub Anda, sesuai dengan semua fitur yang telah kita bangun.
-
-Anda bisa menyalin dan menempelkan teks di bawah ini ke dalam file README.md di proyek Anda.
-
----
 # Sistem Informasi Akademik Sederhana
 
 Proyek ini adalah implementasi sistem informasi akademik sederhana yang dibangun menggunakan CodeIgniter 4. Aplikasi ini berfokus pada interaktivitas antarmuka pengguna (UI) modern dengan memanfaatkan JavaScript untuk manipulasi DOM dan komunikasi dengan server tanpa perlu me-refresh halaman (AJAX).
