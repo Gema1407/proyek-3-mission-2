@@ -1,0 +1,132 @@
+/* --- Skema Warna & Font Global --- */
+:root {
+    --primary-color: #4a69bd;
+    --sidebar-bg: #2c3e50;
+    --sidebar-text: #ecf0f1;
+    --sidebar-text-hover: #ffffff;
+    --sidebar-active-bg: #34495e;
+    --content-bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #343a40;
+    --light-gray: #e9ecef;
+}
+
+body {
+    background-color: var(--content-bg);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    margin: 0;
+}
+
+/* --- Tata Letak Sidebar & Konten Utama --- */
+.sidebar {
+    width: 260px;
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s;
+}
+
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+    width: calc(100% - 260px);
+    transition: margin-left 0.3s;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--sidebar-text-hover);
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    flex-grow: 1;
+}
+
+.sidebar-nav .nav-item .nav-link {
+    color: var(--sidebar-text);
+    padding: 12px 15px;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-nav .nav-item .nav-link:hover {
+    background-color: var(--sidebar-active-bg);
+    color: var(--sidebar-text-hover);
+}
+
+.sidebar-nav .nav-item .nav-link.active {
+    background-color: var(--primary-color);
+    color: var(--sidebar-text-hover);
+    font-weight: 500;
+}
+
+.sidebar-footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--sidebar-active-bg);
+}
+
+/* --- Penyesuaian Komponen Bootstrap --- */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--light-gray);
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #3b5bb0;
+    border-color: #3b5bb0;
+}
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead th {
+    background-color: var(--light-gray);
+    border: none;
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background-color: #eef2f7;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(74, 105, 189, 0.25);
+}
+
+.badge.bg-primary {
+    background-color: var(--primary-color) !important;
+}
